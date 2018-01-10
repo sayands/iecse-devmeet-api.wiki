@@ -1,4 +1,4 @@
-# **Installation guide for softwares required for the IECSE Dev Meet on 12/01/2018**
+# **Installation guide of softwares required for the IECSE Dev Meet on 12/01/2018**
 
 * Python : [Python New Version For Windows,Linux,Mac](https://tutorial.djangogirls.org/en/python_installation/)
 
