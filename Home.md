@@ -14,5 +14,8 @@
 
 * [SQL Alchemy for Linux or Windows](https://www.pythoncentral.io/how-to-install-sqlalchemy/)
 
+* [Sublime Text - A powerful Text Editor](https://www.sublimetext.com/3)
+
+Note : We are using Python 3.5 for the Meet(If you have an earlier version installed,please do update.)
 
 ### Kindly come installed with these softwares on your laptop before attending the workshop on this Friday.
