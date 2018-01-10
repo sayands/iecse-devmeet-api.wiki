@@ -1,0 +1,18 @@
+# **Installation guide for softwares required for the IECSE Dev Meet on 12/01/2018**
+
+* Python : [Python New Version For Windows,Linux,Mac](https://tutorial.djangogirls.org/en/python_installation/)
+
+* Virtual Environment : [venv](https://virtualenv.pypa.io/en/stable/installation/)
+
+* Flask :
+ 
+   * [Flask For Linux](http://flask.pocoo.org/docs/0.12/installation/)
+
+   * [Flask For Windows](http://www1.cmc.edu/pages/faculty/alee/cs40/penv/installFlaskOnWindows.html)
+
+* Git Bash(Only For Windows Users) : [git bash](https://git-scm.com/downloads)
+
+* [SQL Alchemy](https://www.pythoncentral.io/how-to-install-sqlalchemy/)
+
+
+### Kindly come installed with these softwares on your laptop before attending the workshop on this Friday.
