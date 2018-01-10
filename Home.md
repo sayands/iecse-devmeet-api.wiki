@@ -12,7 +12,7 @@
 
 * Git Bash(Only For Windows Users) : [git bash](https://git-scm.com/downloads)
 
-* [SQL Alchemy](https://www.pythoncentral.io/how-to-install-sqlalchemy/)
+* [SQL Alchemy for Linux or Windows](https://www.pythoncentral.io/how-to-install-sqlalchemy/)
 
 
 ### Kindly come installed with these softwares on your laptop before attending the workshop on this Friday.
