@@ -18,4 +18,6 @@
 
 Note : We are using Python 3.5 for the Meet(If you have an earlier version installed,please do update.)
 
+Note : You can use any other text editor like Atom,Brackets,VSCode,etc.(Please dont use MS-Word or Notepad.)
+
 ### Kindly come installed with these softwares on your laptop before attending the workshop on this Friday.
